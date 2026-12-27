@@ -30,13 +30,6 @@ body { background: #fff; color: var(--color-ink); font-family: var(--font-mulish
   ::-webkit-scrollbar-thumb:active { background: #124ba9; }
 }
 
-/* Native SVG cursors stay exact, with no delayed tracking or extra JavaScript. */
-@media (hover: hover) and (pointer: fine) and (forced-colors: none) {
-  html, body { cursor: url("../../public/cursors/blue-arrow.svg") 4 3, default; }
-  :is(a[href], button:enabled, summary, select, [role="button"]):not([aria-disabled="true"]) { cursor: url("../../public/cursors/blue-hand.svg") 13 3, pointer; }
-  input:not([type="button"]):not([type="submit"]):not([type="checkbox"]):not([type="radio"]), textarea, [contenteditable="true"] { cursor: text; }
-}
-
 @media (forced-colors: active) {
   html { scrollbar-color: auto; scrollbar-width: auto; }
   ::-webkit-scrollbar { width: revert; height: revert; }
