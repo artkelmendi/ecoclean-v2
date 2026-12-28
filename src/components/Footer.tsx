@@ -3,6 +3,7 @@ import ArrowIcon from "@/components/ArrowIcon";
 import NextImage from "next/image";
 import { asset } from "@/lib/asset";
 import { BUSINESS, SITE_URL } from "@/lib/site";
+import DevartLine from "./DevartLine";
 
 export default function Footer() {
   return (
@@ -32,6 +33,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="footer-rule mt-14 flex flex-wrap justify-between gap-3 border-t border-white/15 pt-8 text-xs text-white/60"><p>© {new Date().getFullYear()} Eco Clean. All rights reserved.</p><p>eco with us.</p></div>
+        <div className="mt-5 text-[14px] text-white"><DevartLine heart="#3d86f7" /></div>
       </div>
     </footer>
   );
